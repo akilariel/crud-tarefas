@@ -1,0 +1,6 @@
+title,description
+Estudar Node.js,Revisar streams e middlewares
+Fazer o desafio de CRUD,"Criar, listar, atualizar e remover tarefas"
+Importar tarefas via CSV,Testar a importação em massa com csv-parse
+Revisar o projeto,Verificar rotas e tratamento de erros
+Enviar o desafio,Subir o repositório no GitHub
